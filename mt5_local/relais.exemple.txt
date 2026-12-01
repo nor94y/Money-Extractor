@@ -1,0 +1,4 @@
+# Copie ce fichier en relais.txt puis mets 2 lignes SOUS ces commentaires (sans #, sans guillemets) :
+#   1re ligne : l'adresse REST de ta base Upstash (= KV_REST_API_URL sur Vercel)
+#   2e ligne  : le token d'ECRITURE (= KV_REST_API_TOKEN, pas le READ_ONLY)
+# Ne mets JAMAIS relais.txt sur GitHub.

@@ -1,0 +1,2 @@
+# Copie en origines.txt : une adresse de site par ligne
+https://ton-projet.vercel.app
